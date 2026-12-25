@@ -1,1 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+    <link rel="stylesheet" href="index.css">
+    
+</head>
+<body>
+    
+</body>
+</html>
+<header>
+    <h1>Hospital Management System</h1>
+    <p>Welcome to Our Hospital</p>
+  </header>
 
+  <nav>
+    <a href="#" onclick="showSection('dashboard')">Home</a>
+    <a href="#" onclick="showSection('patients')">Patients</a>
+    <a href="#" onclick="showSection('doctors')">Doctors</a>
+    <a href="#" onclick="showSection('appointments')">Appointments</a>
+  </nav>
+
+  <main>
+    <!-- 1. Dashboard Section -->
+    <section id="dashboard" class="page-section">
+      <h2>Dashboard</h2>
+      <div class="container">
+        <div class="box">
+          <h3>Total Patients</h3>
+          <p class="count" id="patient-count">0</p>
+        </div>
+        <div class="box">
+          <h3>Total Doctors</h3>
+          <p class="count" id="doctor-count">0</p>
+        </div>
+        <div class="box">
+          <h3>Appointments</h3>
+          <p class="count" id="appointment-count">0</p>
+        </div>
+        <div class="box revenue-box">
+          <h3>Total Revenue (Fees)</h3>
+          <p class="count" id="revenue-count">₹0</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Patients Section -->
+    <section id="patients" class="page-section" style="display:none;">
+      <h2>Add New Patient</h2>
+      <form onsubmit="addPatient(event)" class="app-form">
+        <input type="text" id="newPName" placeholder="Patient Name" required>
+        <input type="number" id="newPAge" placeholder="Age" required>
+        <input type="text" id="newPDisease" placeholder="Disease / Problem" required>
+        <input type="tel" id="newPPhone" placeholder="Mobile Number" required>
+        <button type="submit">Add Patient</button>
+      </form>
+
+      <h3 class="sub-heading">Patients List</h3>
+      <input type="text" id="searchPatient" class="search-box" onkeyup="renderData()" placeholder="Search patient by name...">
+      <div id="patient-list" class="card-list"></div>
+    </section>
+
+    <!-- 3. Doctors Section -->
+    <section id="doctors" class="page-section" style="display:none;">
+      <h2>Add New Doctor</h2>
+      <form onsubmit="addDoctor(event)" class="app-form">
+        <input type="text" id="newDName" placeholder="Doctor Name (e.g. Dr. Sharma)" required>
+        <input type="text" id="newDSpec" placeholder="Specialty (e.g. Cardiologist)" required>
+        <input type="number" id="newDFee" placeholder="Consultation Fee (₹)" required>
+        <input type="text" id="newDTime" placeholder="Timing (e.g. 10 AM - 2 PM)" required>
+        <button type="submit">Add Doctor</button>
+      </form>
+
+      <h3 class="sub-heading">Our Doctors & Fees</h3>
+      <div id="doctor-list" class="card-list"></div>
+    </section>
+
+    <!-- 4. Appointments Section -->
+    <section id="appointments" class="page-section" style="display:none;">
+      <h2>Book Appointment</h2>
+      <form onsubmit="addAppointment(event)" class="app-form">
+        <input type="text" id="pName" placeholder="Patient Name" required>
+        <select id="dSelect" required>
+          <option value="">-- Select Doctor & Fee --</option>
+        </select>
+        <input type="date" id="appDate" required>
+        <button type="submit">Book Appointment</button>
+      </form>
+
+      <h3 class="sub-heading">Booked Appointments</h3>
+      <div id="appointment-list" class="card-list"></div>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>

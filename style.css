@@ -1,1 +1,163 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #333;
+}
+
+header {
+  background: #087f8c;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+nav {
+  background: #05616b;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+main {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+h2 {
+  color: #087f8c;
+  margin-bottom: 15px;
+}
+
+.sub-heading {
+  color: #05616b;
+  margin-top: 22px;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* Dashboard Cards */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 5px solid #087f8c;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.revenue-box {
+  border-left-color: #16a34a;
+}
+
+.box h3 {
+  font-size: 16px;
+  color: #555;
+}
+
+.box .count {
+  font-size: 28px;
+  font-weight: bold;
+  color: #087f8c;
+  margin-top: 8px;
+}
+
+.revenue-box .count {
+  color: #16a34a;
+}
+
+/* Forms & Inputs */
+.app-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.app-form input, .app-form select, .search-box {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  width: 100%;
+  background: white;
+}
+
+.search-box {
+  margin-bottom: 10px;
+  border-color: #087f8c;
+}
+
+.app-form button {
+  padding: 12px;
+  background: #087f8c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Lists & Delete Buttons */
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.list-item {
+  background: white;
+  padding: 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  line-height: 1.5;
+}
+
+.fee-badge {
+  display: inline-block;
+  background: #dcfce7;
+  color: #166534;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.del-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  cursor: pointer;
+}

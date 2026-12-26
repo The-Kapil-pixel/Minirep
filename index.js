@@ -74,7 +74,7 @@ function renderData() {
       </div>
     `;
 
-    dSelect.innerHTML += '<option value="${index}">${d.name} (${d.spec}) - ₹${d.fee}</option>';
+    dSelect.innerHTML += '<option value="' + index + '" >' +d.name + ' (' + d.spec + ') - ₹' + d.fee + '</option>';
   });
 
   // 4. अपॉइंटमेंट की लिस्ट दिखाएं
@@ -130,6 +130,10 @@ function addAppointment(event) {
   const date = document.getElementById('appDate').value;
 
   const selectedDoc = doctors[docIndex];
+  if(!selectedDoc){
+    alert('Pehle Doctors section me doctor add karen!');
+    return;
+  }
   appointments.push({
     patient,
     doctor: selectedDoc.name,

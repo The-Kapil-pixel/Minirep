@@ -74,7 +74,7 @@ function renderData() {
       </div>
     `;
 
-    dSelect.innerHTML += <option value="${index}">${d.name} (${d.spec}) - ₹${d.fee}</option>;
+    dSelect.innerHTML += '<option value="${index}">${d.name} (${d.spec}) - ₹${d.fee}</option>';
   });
 
   // 4. अपॉइंटमेंट की लिस्ट दिखाएं
